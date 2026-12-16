@@ -26,6 +26,7 @@ const NAV_ITEMS = [
     ],
   },
   { key: "materiales", label: "Materiales", href: "materiales/" },
+  { key: "venta-acero-inoxidable", label: "Venta de Acero Inoxidable", href: "venta-acero-inoxidable/" },
   { key: "capacidad-instalada", label: "Capacidad", href: "capacidad-instalada/" },
   { key: "industrias", label: "Industrias", href: "industrias/" },
   { key: "proyectos", label: "Proyectos", href: "proyectos/" },
@@ -73,6 +74,14 @@ const PAGES = [
     title: "Soluciones Metalmecánicas Integrales | Laser Steel",
     description:
       "Acompañamiento integral desde el análisis del plano hasta la entrega: corte, plegado, ensamble y asesoría técnica para proyectos metalmecánicos completos.",
+  },
+  {
+    key: "venta-acero-inoxidable",
+    outDir: "venta-acero-inoxidable",
+    contentFile: "venta-acero-inoxidable.html",
+    title: "Venta de Acero Inoxidable | Láminas, Rollos y Placas | Laser Steel",
+    description:
+      "Venta de acero inoxidable AISI 304, 304L, 316, 316L y 430 en láminas completas, por tramos, rollos, placas y flejes. Acabados 2B, BA, satinado, espejo, alfajor y perforado.",
   },
   {
     key: "capacidad-instalada",
